@@ -1,0 +1,13 @@
+{
+	"name" : "RAGEMP.PRO (redage_v2)",
+	"url" : "https://ragemp.pro",
+	"voice-chat" : true,
+	"voice-chat-sample-rate": 48000,
+	"language": "ru",
+	"gamemode" : "roleplay", 
+	"announce" : false,
+	"csharp" : "enabled",
+	"port": 22005,
+	"stream-distance" : 250.0,
+	"maxplayers" : 100
+}
